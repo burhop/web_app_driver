@@ -1,0 +1,30 @@
+# Secrets — NEVER commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Skyvern local state
+.skyvern/
+
+# Docker volumes (runtime data)
+docker/volumes/postgres-data/
+docker/volumes/screenshots/
+docker/volumes/task-runs/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
